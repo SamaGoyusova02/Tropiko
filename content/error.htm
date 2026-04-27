@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="../src/font.css">
+    <style>
+        .Logo{
+            width: 110px;
+            animation: logoTopBottom 3s linear infinite;
+        }
+        .reng{
+            animation: rengdeyis 3s linear infinite;
+        }
+        @keyframes rengdeyis {
+             0%{
+                color: black;
+            }
+            50%{
+              color: #fc5d35;
+            }
+            100%{
+                color: black;
+            }
+        }
+        @keyframes logoTopBottom {
+            0%{
+                transform: scale(1);
+            }
+            50%{
+                transform: scale(1.1);
+            }
+            100%{
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-[70vh] flex items-center justify-center px-6">
+    <div class="text-center">
+        <div class="relative inline-block">
+            <h2 class="text-[12rem] font-[Poppins] font-black text-[#f3f3f3] ">404</h2>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <img class="Logo" src="../img/logo.png" alt="logo" />
+            </div>
+        </div>
+
+        <div class="mt-[-2rem] relative">
+            <h2 class="reng text-3xl md:text-4xl font-[Poppins] font-bold text-[#2e2e2d] uppercase tracking-tight">NOT FOUND! </h2>
+          
+        </div>
+
+   
+    </div>
+</div>
+</body>
+</html>
