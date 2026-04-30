@@ -16,32 +16,34 @@
 <body>
     <header>
         <div class="flex justify-between px-5  md:justify-around lg:justify-around items-center bg-[#f7f7f7] py-5">
-            <div class="flex items-center gap-3 justify-center">
+            <div class="flex items-center gap-3 justify-center -order-1">
                 <img class="w-[50px]" src="img/logo.png" alt="" />
                 <span class="uppercase font-[Poppins] font-[700] text-[#2e2e2d] text-[1.2em] ">Tropiko</span>
             </div>
             <ul class="flex items-center gap-12 text-[#343434] font-[Poppins] hidden md:flex lg:flex">
-                <li onclick="LoadPage('home')"><a href="#home">Home</a></li>
-                <li onclick="LoadPage('fruits')"><a href="#fruits">Fruits</a></li>
-                <li onclick="LoadPage('services')"><a href="#services">Services</a></li>
-                <li onclick="LoadPage('contact')" class="shrink-0"><a href="#contact">Contact Us</a></li>
+                <li data-key="home" onclick="LoadPage('home')"><a href="#home">Home</a></li>
+                <li data-key="fruits"  onclick="LoadPage('fruits')"><a href="#fruits">Fruits</a></li>
+                <li data-key="services" onclick="LoadPage('services')"><a href="#services">Services</a></li>
+                <li data-key="contact" onclick="LoadPage('contact')" class="shrink-0"><a href="#contact">Contact Us</a></li>
                 <li><i class="fa-solid fa-magnifying-glass text-[1.1em]"></i></li>
-                <l class="bg-[#fc5d35] w-[120px] h-[30px] flex justify-center items-center text-white text-[.9em]">GET A
-                    QUOTE</l>
+                <li data-key="buttonnav" class="bg-[#fc5d35] w-[120px] h-[30px] flex justify-center items-center text-white text-[.9em]"></li>
             </ul>
-            <div class="md:hidden lg:hidden"><i onclick="openMenu()" class="fa-solid fa-bars text-3xl font-[500]"></i>
+            <div class="md:hidden lg:hidden order-1"><i onclick="openMenu()" class="fa-solid fa-bars text-3xl font-[500]"></i>
+            </div>
+            <div class="-order-1 flex gap-3">
+                <button onclick="ChangeLang('az')" class="bg-[#fc5d35] w-[40px] h-[30px] text-white rounded-[5px]">AZ</button>
+                <button onclick="ChangeLang('en')" class="bg-[#000] w-[40px] h-[30px] text-white rounded-[5px]">EN</button>
             </div>
         </div>
 
         <div id="Menubar" class="bg-[#f7f7f7] h-0 overflow-hidden md:hidden lg:hidden">
             <ul class="flex flex-col items-center gap-5 py-6 text-[#343434] font-[Poppins]">
-               <li onclick="LoadPage('home')"><a href="#home">Home</a></li>
-                <li onclick="LoadPage('fruits')"><a href="#fruits">Fruits</a></li>
-                <li onclick="LoadPage('services')"><a href="#services">Services</a></li>
-                <li onclick="LoadPage('contact')" class="shrink-0"><a href="#contact">Contact Us</a></li>
+               <li data-key="home"  onclick="LoadPage('home')"><a href="#home"></a></li>
+                <li data-key="fruits" onclick="LoadPage('fruits')"><a href="#fruits"></a></li>
+                <li data-key="services" onclick="LoadPage('services')"><a href="#services"></a></li>
+                <li  data-key="contact" onclick="LoadPage('contact')" class="shrink-0"><a href="#contact"></a></li>
                 <li><i class="fa-solid fa-magnifying-glass text-[1.1em]"></i></li>
-                <l class="bg-[#fc5d35] w-[120px] h-[30px] flex justify-center items-center text-white text-[.9em]">GET A
-                    QUOTE</l>
+                <li  data-key="buttonnav" class="bg-[#fc5d35] w-[120px] h-[30px] flex justify-center items-center text-white text-[.9em]"></li>
             </ul>
         </div>
     </header>
@@ -55,40 +57,40 @@
         <div
             class="flex flex-col lg:flex-row md:flex-row gap-7 lg:gap-0 justify-center md:justify-evenly lg:justify-evenly items-center">
             <div class="text-center lg:text-start">
-                <p class="font-[Poppins] font-[500] text-[1.2em]">Fruits</p>
-                <p class="font-[Poppins] mt-3">randomised</p>
-                <p class="font-[Poppins]">words which</p>
-                <p class="font-[Poppins]">don't look even</p>
-                <p class="font-[Poppins]">slightly</p>
-                <p class="font-[Poppins]">believable. If you</p>
-                <p class="font-[Poppins]">are going to use</p>
-                <p class="font-[Poppins]">a passage of</p>
-                <p class="font-[Poppins]">Lorem Ipsum</p>
+                <p data-key="footDiv11" class="font-[Poppins] font-[500] text-[1.2em]"></p>
+                <p data-key="footDiv12" class="font-[Poppins] mt-3"></p>
+                <p data-key="footDiv13" class="font-[Poppins]"></p>
+                <p data-key="footDiv14" class="font-[Poppins]"></p>
+                <p data-key="footDiv15" class="font-[Poppins]"></p>
+                <p data-key="footDiv16" class="font-[Poppins]"></p>
+                <p data-key="footDiv17" class="font-[Poppins]"></p>
+                <p data-key="footDiv18" class="font-[Poppins]"></p>
+                <p data-key="footDiv19" class="font-[Poppins]"></p>
             </div>
             <div class="text-center lg:text-start">
-                <p class="font-[Poppins] font-[500] text-[1.2em]">Services</p>
-                <p class="font-[Poppins] mt-3">randomised</p>
-                <p class="font-[Poppins]">words which</p>
-                <p class="font-[Poppins]">don't look even</p>
-                <p class="font-[Poppins]">slightly</p>
-                <p class="font-[Poppins]">believable. If you</p>
-                <p class="font-[Poppins]">are going to use</p>
-                <p class="font-[Poppins]">a passage of</p>
-                <p class="font-[Poppins]">Lorem Ipsum</p>
+                <p data-key="footDiv21" class="font-[Poppins] font-[500] text-[1.2em]"></p>
+                <p data-key="footDiv12" class="font-[Poppins] mt-3"></p>
+                <p data-key="footDiv13" class="font-[Poppins]"></p>
+                <p data-key="footDiv14" class="font-[Poppins]"></p>
+                <p data-key="footDiv15" class="font-[Poppins]"></p>
+                <p data-key="footDiv16" class="font-[Poppins]"></p>
+                <p data-key="footDiv17" class="font-[Poppins]"></p>
+                <p data-key="footDiv18" class="font-[Poppins]"></p>
+                <p data-key="footDiv19" class="font-[Poppins]"></p>
             </div>
             <div class="text-center lg:text-start">
-                <p class="font-[Poppins] font-[500] text-[1.2em]">List</p>
-                <p class="font-[Poppins] mt-3">randomised</p>
-                <p class="font-[Poppins]">words which</p>
-                <p class="font-[Poppins]">don't look even</p>
-                <p class="font-[Poppins]">slightly</p>
-                <p class="font-[Poppins]">believable. If you</p>
-                <p class="font-[Poppins]">are going to use</p>
-                <p class="font-[Poppins]">a passage of</p>
-                <p class="font-[Poppins]">Lorem Ipsum</p>
+                <p data-key="footDiv31" class="font-[Poppins] font-[500] text-[1.2em]"></p>
+                <p data-key="footDiv12" class="font-[Poppins] mt-3"></p>
+                <p data-key="footDiv13" class="font-[Poppins]"></p>
+                <p data-key="footDiv14" class="font-[Poppins]"></p>
+                <p data-key="footDiv15" class="font-[Poppins]"></p>
+                <p data-key="footDiv16" class="font-[Poppins]"></p>
+                <p data-key="footDiv17" class="font-[Poppins]"></p>
+                <p data-key="footDiv18" class="font-[Poppins]"></p>
+                <p data-key="footDiv19" class="font-[Poppins]"></p>
             </div>
             <div class="text-center lg:text-start">
-                <p class="font-[Poppins] font-[500] text-[1.2em]">Follow Us</p>
+                <p data-key="follow" class="font-[Poppins] font-[500] text-[1.2em]"></p>
                 <p class="my-2 flex justify-center items-center gap-3">
                     <span
                         class="bg-black text-white w-[40px] h-[40px] rounded-[50%] flex justify-center items-center hover:bg-[#fc5d35] duration-300 ease-in-out"><i
@@ -103,19 +105,20 @@
                         class="bg-black text-white w-[40px] h-[40px] rounded-[50%] flex justify-center items-center hover:bg-[#fc5d35] duration-300 ease-in-out"><i
                             class="fa-brands fa-instagram"></i></span>
                 </p>
-                <p class="font-[Poppins] mb-2 text-[1.3em]">Subscribe Now</p>
+                <p data-key="subscribeNow" class="font-[Poppins] mb-2 text-[1.3em]"></p>
                 <p><input class="border" type="text" /></p>
-                <p class="flex justify-center lg:justify-start"><button
-                        class="bg-[#fc5d35] mt-5 w-[120px] h-[36px] flex justify-center items-center text-white">Subscribe</button>
+                <p  class="flex justify-center lg:justify-start"><button data-key="subscribe"
+                        class="bg-[#fc5d35] mt-5 w-[130px] h-[36px]  flex justify-center items-center text-white"></button>
                 </p>
             </div>
         </div>
         <div class="bg-[#efeded] h-[70px] flex justify-center items-center mt-15">
-            <p class="text-center px-2">Copyright © 2019 All Rights Reserved By Free Html Templates</p>
+            <p data-key="footEnd" class="text-center px-2"></p>
         </div>
     </footer>
   
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+    <script src="lang.js"></script>
     <script src="app.js"></script>
 </body>
 
