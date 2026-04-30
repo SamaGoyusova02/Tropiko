@@ -2,7 +2,7 @@ let translate = {}
 async function LoadTranslate() {
     const response = await fetch('data.json')
     translate = await response.json()
-    const dil = localStorage.getItem(('lang') || 'az')
+    const dil = localStorage.getItem('lang') || 'az'
     ChangeLang(dil)
 }
 
